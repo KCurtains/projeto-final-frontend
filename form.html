@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./scripts/script.js" defer></script>
+    <script src="./scripts/livro.js" ></script>
+    <link rel="icon" href="imagens/loggo.png" />
+    <link rel="stylesheet" type="text/css" href="./style/style.css" />
+    <title>King's Books Acervo</title>
+</head>
+<body>
+    <header>
+        <div id="header-top">
+            <div id="logo"><a href=""><img src="imagens/loggo.png" alt=""></a></div>
+            <div class="settings">
+                <img class="dark-theme" src="./imagens/moon.png" alt="">
+                <img class="form" src="./imagens/sugestões.png" alt="">
+            </div>
+        </div>
+        <div id="header-bottom">
+            <div id="about"><a href="index.html">sobre</a></div>
+            <div id="acervo"><a href="acervo.html">acervo</a></div>
+            <div id="more-read"><a href="mais-lidos.html">mais lidos</a></div>
+        </div>
+    </header>
+    <main>
+        <h2>Não encontrou um livro? Tem algo que gostaria de melhorar no site?</h2>
+        <h1>Nos diga o que você pensa!</h1>
+        <div id="form">
+            <form action="">
+                <h2>Nome:</h2>
+                <input class="input-text" type="text"  name="nome"  placeholder="  nome completo" maxlength="50" autofocus required>
+                <br><br>
+                <h2>E-mail:</h2>
+                <input class="input-text" type="email"  name="email"  placeholder="  e-mail"  maxlength="50" required>
+                <br><br>
+                <h2>Diga-nos o que pensa:</h2>
+                <textarea class="input-text" placeholder="Diga-nos, em que podemos melhorar?" name="obs" rows="6" cols="50" required></textarea>
+                <br> <br>
+                <div id="form-buttons">
+                    <input class="button" type="submit" value="Enviar">
+                    <input class="button" type="reset" value="Limpar">
+                </div>
+
+            </form>
+        </div>
+    </main>
+    <footer>
+        IFSP - 2024
+    </footer>
+</body>
+</html>

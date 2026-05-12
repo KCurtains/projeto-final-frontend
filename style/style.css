@@ -1,0 +1,456 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+:root{
+    --blue: rgb(74, 98, 214);
+    --white: rgb(245, 245, 245);
+    --light_gray: rgb(231, 237, 242);
+    --fade_black: rgba(0, 0, 0, 0.4);
+    --kinda_black: #181818;
+    --dark_gray: #333232;
+}
+/*starting*/
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+}
+html{
+    background-color: var(--light_gray); 
+}
+/*header*/
+
+header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    height: 20%;
+    z-index: 2;
+}
+#header-top{
+    padding-top: 2vh;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    text-align: center;
+    align-items: center;
+    background-color: var(--light_gray);
+
+
+}
+#header-top div{
+    width: 50%;
+}
+#header-top a img{
+    width: 30%;
+}
+#logo{
+    text-align: left;
+    padding-left: 10vw;
+}
+.settings{
+    display: flex;
+    justify-content: right;
+    text-align: right;
+    margin-right: 6vw;
+
+}
+.settings img{
+    width: 25%;
+    padding-left: 10px;
+}
+#header-bottom{
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--blue);
+    padding: 1vh;
+    width: 90%;
+    border-radius: 15px;
+    box-shadow: 2px 2px 2px var(--fade_black);
+
+}
+#header-bottom div {
+    margin: 1vh;
+    width: 33%;
+    text-align: center;
+    max-height: 1.8rem;
+
+}
+a{
+    text-decoration: none;
+    align-items: center;
+    color: var(--white);
+
+}
+
+
+/*Main*/
+
+main{
+    margin-top: 35%;
+    margin-bottom: 10%;
+}
+h1, h2{
+    text-align: center;
+}
+.texto{
+    background-color: var(--white);
+    width: 80%;
+    box-shadow: 2px 2px 7px var(--fade_black);
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 1.2rem;
+    margin: 3vh auto;
+    text-align: justify;
+    
+
+}
+#social{
+    margin: 1vh auto 2vh auto;
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+#social img{
+    width: 15%;
+}
+.book-container{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.btn-prev, .btn-next{
+    background-color: var(--blue);
+    color: var(--white);
+    width: 15%;
+    text-align: center;
+    font-size: 3rem;
+    font-weight: bolder;
+    border-radius: 15px;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    padding-top: 10vw;
+    padding-bottom: 10vw;
+}
+
+.book{
+    width: 65%;
+    background-color: var(--white);
+    box-shadow: 2px 2px 7px var(--fade_black);
+    border-radius: 20px;
+    padding: 3vh;
+    margin: 2vh auto 8vh auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.book img{
+    border-radius: 10px;
+    width: 95%;
+    height: 50vh;
+    object-fit: cover;
+    margin: auto auto 2vh auto;
+}
+.title-book, .review{
+    display: flex;
+    align-items: first baseline;
+    font-weight: bold;
+}
+.title-book{
+    width: 90%;
+    justify-content: space-between;
+    max-height: 20%;
+}
+.star{
+    font-size: 1.3rem;
+    text-align: right;
+}
+.button-store{
+    background-color: var(--blue);
+    width: 85%;
+    padding: 2vh;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bolder;
+    color: var(--white);
+    border-radius: 10px;
+    margin-top: 2vh;
+    max-height: 1.4rem;
+}
+.full-screen{
+    display: none;
+}
+
+#type{
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    margin: 2vh auto 2vh auto;
+}
+select{
+    margin-left: 10px;
+    padding: .2vh 2vh;
+    border-radius: 5px;
+    border: none;
+    box-shadow: 2px 2px 3px var(--fade_black);
+}
+
+.second-main{
+    margin-top: 10%;
+}
+#main-book-page{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--white);
+    box-shadow: 2px 2px 7px var(--fade_black);
+    border-radius: 15px;
+    width: 85%;
+    margin: auto;
+    padding: 2vh;
+}
+#main-book-page #capa{
+    border-radius: 10px;
+    width: 45%;
+    height: 45%;
+}
+#fixing{
+    display: flex;
+
+}
+#content{
+    margin-top: 5vh;
+    margin-left: 2vh;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+#exit{
+    color: black;
+    font-weight: bold;
+    font-size: 1.5rem;
+    text-align: right;
+}
+#primary{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+#primary h2{
+    text-align: left;
+}
+#secondary{
+    padding-top: 4vh;
+    padding-left: 1vh;
+    text-align: left;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+#page-book-rate p{
+    font-size: 2rem;
+}
+
+.book-info{
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    
+}
+#about-text{
+    padding-top: 5vh;
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-indent: 5vh;
+    text-align: justify;
+    
+}
+.review-container{
+
+    display: flex;
+    flex-direction: column;
+    padding-top: 3vh;
+    width: 90%;
+    margin: 2vh;
+    text-align: justify;
+}
+.review-top{
+    display: flex;
+    flex-direction: column;
+}
+.user{
+    display: flex;
+    padding: 1vh 1vh;
+    width: 100%;
+    align-items: center;
+}
+.user-icon{
+    width: 15%;
+}
+.user-name{
+    text-align: left;
+    padding-left: 1vh;
+}
+.user ~ .review{
+    padding-left: 2vh;
+    padding-bottom: 3vh;
+}
+
+#form{
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    background-color: var(--white);
+    width: 80%;
+    margin: 4vh auto;
+    padding: 1vh;
+    border-radius: 15px;
+    box-shadow: 2px 2px 5px var(--fade_black);
+    justify-content: center;
+}
+
+.input-text{
+    background-color: var(--light_gray);
+    border: dotted 2px var(--fade_black);
+    border-radius: 5px;
+    width: 80%;
+}
+.button{
+    border: none;
+    background-color: var(--blue);
+    color: var(--white);
+    padding: 1vh 3vh;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+#form-buttons{
+    display: flex;
+    justify-content: space-around;
+    margin: auto;
+}
+.title{
+    font-size: .9rem;
+}
+
+/*footer*/
+
+footer{
+    width: 100%;
+    text-align: center;
+    bottom: 0;
+    position: fixed;
+    background-color: var(--light_gray);
+}
+
+@media (min-width: 768px){
+    .user-icon{
+        width: 5%;
+    }
+    #main-book-page #capa{
+        width: 25%;
+    }
+    #form{
+        width: 60%;
+    }
+    .input-text{
+        width: 70%;
+    }
+    .button:hover, .settings img:hover{
+        transform: scale(1.2);
+        transition: .1s ease-in-out;
+        cursor: pointer;
+    } 
+    .book img:hover{
+        filter: brightness(0.6);
+        transition: .2s ease-in-out;
+        position: static;
+        cursor: pointer;
+    }
+    #header-bottom{
+        font-size: 1.5rem;
+    }
+    .settings img{
+        width: 10%;
+    }
+    #type{
+        justify-content: right;
+        margin-right: 10vw;
+    }
+    #top-books{
+        display: flex;
+        justify-content: space-around;
+        width: 90%;
+        margin: auto;
+    }
+    #top-books .book-container{
+        width: 30%;
+    }
+    .phone-screen{
+        display: none;
+    }
+    .full-screen{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+    .full-screen .book{
+        width: 20%;
+    }
+    .btn-prev, .btn-next{
+        height: 0vh;
+        width: 10%;
+    }
+    main{
+        margin-top: 15%;
+    }
+    #social{
+        width: 30%;
+    }
+    #social img:hover, #header-top a img:hover{
+        animation-duration: 1s;
+        animation-name: icons;
+        
+    }
+    
+    @keyframes icons {
+        0% {transform: scale(1); }     
+        30% {transform: scale(0.8);}     
+        60% {transform: scale(1.2);}     
+        100% {transform: scale(1);}     
+          
+    }
+    #header-top div a img{
+        width: 15%;
+        cursor: pointer;
+    }
+    #header-top #logo a img{
+        width: 15%;
+        cursor: pointer;
+    }
+    .review-container{
+        width: 65%;
+    }
+    #header-bottom div a:hover{
+        font-size: 1.8rem;
+        transition: .2s ease-in-out;
+    }
+    .btn-prev:hover, .btn-next:hover{
+        font-size: 4rem;
+        transition: .2s ease-in-out;
+        cursor: pointer;
+    }
+    .button-store:hover{
+        font-size: 1.4rem;
+        transition: .1s ease-in-out;
+        cursor: pointer;
+    }
+}
